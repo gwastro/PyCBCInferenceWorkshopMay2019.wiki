@@ -1,7 +1,5 @@
-# PyCBC Inference Workshop
-**14 - 16 May, 2019**
-
-**University of Portsmouth, UK**
+## 14 - 16 May, 2019
+### University of Portsmouth, UK
 
 This workshop will provide attendees with an introduction to PyCBC Inference. PyCBC Inference is a python-based parameter estimation tool for gravitational wave astronomy. It has been used in several publications to date, involving both multimessenger astrophysics, and tests of general relativity.
 
@@ -14,7 +12,7 @@ The goal of the workshop is to provide attendees with enough practical know-how 
 
 For more details, see the [[Program]] page.
 
-There is no registration fee for the workshop. For details on registration and accommodation, see the [[Registration]] page.
+There is no registration fee for the workshop. See the links in the sidebar for details on registering, accommodation, and travel.
 
 ***
 
