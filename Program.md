@@ -5,13 +5,13 @@
  * Intro to parameter estimation in gravitational wave astronomy [Collin]
    * Basics of Bayesian Inference
    * Application to gravitational-wave astronomy
- * Markov-chain Monte Carlo (MCMC) [Collin? Vivien? Will Farr?]
+ * Markov-chain Monte Carlo (MCMC) [Collin? Vivien Raymond?]
    * Basic theory
    * Ensemble sampling
    * Parallel tempering
    * Implementations
    * Practical considerations: convergence tests, thinning
- * Thermodynamic integration [?]
+ * Thermodynamic integration [Vivien? Duncan Brown?]
    * Theory
    * Practical considerations
  * Nested sampling [Ian? John Veitch?]
@@ -31,7 +31,7 @@
    * Variable vs sampling vs waveform parameters
    * Using transforms
  * Available samplers and settings
-   * Emcee/EmceePT [Collin; Soumi?]
+   * Emcee/EmceePT [Collin; Soumi De?]
    * Epsie [Collin]
    * CPNest [Sumit?]
    * Multinest [Daniel Finstad?]
