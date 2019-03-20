@@ -14,7 +14,7 @@
  * Thermodynamic integration [Vivien? Duncan Brown?]
    * Theory
    * Practical considerations
- * Nested sampling [Ian? John Veitch?]
+ * Nested sampling [Ian? John Veitch? Sumit Kumar?]
    * Basic theory
    * Implementations
    * Practical considerations: choosing number of live points, tolerance; ...
