@@ -1,4 +1,4 @@
-[[Home]]
+[[Home|PyCBC Inference Workshop]]
 
 [[Program]]
 
