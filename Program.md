@@ -1,27 +1,82 @@
 ## Tuesday 14 May
+*Day's goal:* Understand how to do a parameter estimation analysis and how to interpret results.
 
-Morning: **Foundational concepts of Gravitational-wave parameter estimation**
- * Intro to parameter estimation in gravitational wave astronomy [Collin (?)]
+**Morning:** *Foundational concepts of gravitational-wave parameter estimation*
+ * Intro to parameter estimation in gravitational wave astronomy [Collin]
    * Basics of Bayesian Inference
    * Application to gravitational-wave astronomy
  * Markov-chain Monte Carlo (MCMC) [Collin? Vivien? Will Farr?]
    * Basic theory
    * Ensemble sampling
    * Parallel tempering
-   * Implementations: emcee, emcee_pt, epsie
+   * Implementations
    * Practical considerations: convergence tests, thinning
  * Thermodynamic integration [?]
    * Theory
    * Practical considerations
  * Nested sampling [Ian? John Veitch?]
    * Basic theory
-   * Implementations: multinest, cpnest
+   * Implementations
    * Practical considerations: choosing number of live points, tolerance; ...
 
-Afternoon: **How to use PyCBC Inference**
+**Afternoon:** *How to use PyCBC Inference*
  * Introduction [Collin]
    * Code overview
    * How to set up a simple test run
- * Advanced configuration settings
- * Plotting
- 
+   * How to set up a CBC analysis
+   * Output file format
+   * Plotting results
+  * Defining priors and parameters
+   * Distributions module
+   * Variable vs sampling vs waveform parameters
+   * Using transforms
+ * Available samplers and settings
+   * Emcee/EmceePT [Collin; Soumi?]
+   * Epsie [Collin]
+   * CPNest [Sumit?]
+   * Multinest [Daniel Finstad?]
+ * Available models and their use [Alex Nitz]
+   * Test models
+   * Gaussian noise
+   * Marginalized phase
+   * Single template
+   * Relative binning (?)
+   * ROQ (?) [Seb?]
+ * Loading data with the strain module [Ian]
+   * Data conditioning
+   * PSD estimation
+   * Practical considerations: wrap around, inverse spectrum truncation, etc.
+ * Using the workflows [Chris Biwer? Collin?]
+   * Standard workflow
+   * Injection (percentile-percentile test) workflow
+
+## Wednesday 15 May
+*Day's goal:* Understand how the code works and how to modify it for new projects.
+
+**Morning:**
+ * Code road map [Collin]
+   * What's called where
+   * Module structure
+ * An introduction to python classes [Collin? Alex Nitz?]
+   * What is a class
+   * Class inheritance
+   * Abstract base classes
+   * How this is used in the inference module
+ * The models module [Alex Nitz?]
+   * Basic API
+   * How to add a new model
+ * The sampler and io module [Collin]
+   * Broad overview
+
+**Afternoon:**
+ * The waveforms module [Ian? Alex? Collin?]
+   * LALSuite wrapping
+   * Adding new waveforms
+ * Parallelization [Alex Nitz]
+   * Multiprocessing
+   * MPI
+ * How to contribute using github [?]
+ * Open project time
+
+## Thursday 16 May
+*Day's goal:* Start work on projects
