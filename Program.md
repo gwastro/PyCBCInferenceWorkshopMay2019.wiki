@@ -65,7 +65,7 @@
  * The models module [Alex Nitz?]
    * Basic API
    * How to add a new model
- * The sampler and io module [Collin]
+ * The sampler and I/O module [Collin]
    * Broad overview
 
 **Afternoon:**
@@ -79,4 +79,13 @@
  * Open project time
 
 ## Thursday 16 May
-*Day's goal:* Start work on projects
+*Day's goal:* Work on projects, establish improvements to work on for future.
+
+This day will mostly be unstructured parallel time, giving people a chance to use PyCBC Inference for their own projects, and to ask questions about anything they found unclear from the first two days.
+
+**Morning:**
+ * Discussion: what can be improved?
+ * Discussion: how to implement on a cluster? Continue to use Condor? Slurm? Other options?
+
+**Afternoon:**
+ * Open project time
