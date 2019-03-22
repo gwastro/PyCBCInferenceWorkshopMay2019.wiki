@@ -1,3 +1,5 @@
+**NOTE: SCHEDULE AND TOPICS SUBJECT TO CHANGE**
+
 ## Tuesday 14 May
 *Day's goal:* Understand how to do a parameter estimation analysis and how to interpret results.
 
