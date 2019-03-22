@@ -2,80 +2,80 @@
 *Day's goal:* Understand how to do a parameter estimation analysis and how to interpret results.
 
 **Morning:** *Foundational concepts of gravitational-wave parameter estimation*
- * Intro to parameter estimation in gravitational wave astronomy [Collin]
+ * Intro to parameter estimation in gravitational wave astronomy (~40 min) [Collin Capano]
    * Basics of Bayesian Inference
    * Application to gravitational-wave astronomy
- * Markov-chain Monte Carlo (MCMC) [Collin? Vivien Raymond?]
+ * Markov-chain Monte Carlo (MCMC) (~40min) [TBA]
    * Basic theory
    * Ensemble sampling
    * Parallel tempering
    * Implementations
    * Practical considerations: convergence tests, thinning
- * Thermodynamic integration [Vivien? Duncan Brown?]
+ * Thermodynamic integration (~20min) [TBA]
    * Theory
    * Practical considerations
- * Nested sampling [John Veitch? Sumit Kumar?]
+ * Nested sampling (~40min) [TBA]
    * Basic theory
    * Implementations
    * Practical considerations: choosing number of live points, tolerance; ...
 
-**Afternoon:** *How to use PyCBC Inference*
- * Introduction [Collin]
+**Afternoon:** *How to use PyCBC Inference 1*
+ * *Tutorial* Introduction to PyCBC (~1h) [Alex Nitz]
+   * Tutorial covering basics of waveform generation, matched filtering
+   * Data conditioning
+   * PSD estimation
+   * Practical considerations: wrap around, inverse spectrum truncation, etc.
+ * *Tutorial* Introduction to PyCBC Inference (~1h) [Collin Capano]
    * Code overview
    * How to set up a simple test run
    * How to set up a CBC analysis
    * Output file format
    * Plotting results
-  * Defining priors and parameters
-   * Distributions module
+ * *Tutorial* Defining priors and parameters (~30m) [Collin Capano]
    * Variable vs sampling vs waveform parameters
+   * The distributions module
    * Using transforms
- * Available samplers and settings
-   * Emcee/EmceePT [Collin; Soumi De?]
-   * Epsie [Collin]
-   * CPNest [Sumit?]
-   * Multinest [Daniel Finstad?]
- * Available models and their use [Alex Nitz]
-   * Test models
-   * Gaussian noise
-   * Marginalized phase
-   * Single template
-   * Relative binning (?)
-   * ROQ (?) [Seb?]
- * Loading data with the strain module [Ian]
-   * Data conditioning
-   * PSD estimation
-   * Practical considerations: wrap around, inverse spectrum truncation, etc.
- * Using the workflows [Chris Biwer? Collin?]
+ * Using the workflows (~30m) [TBA]
    * Standard workflow
    * Injection (percentile-percentile test) workflow
 
 ## Wednesday 15 May
 *Day's goal:* Understand how the code works and how to modify it for new projects.
 
-**Morning:**
- * Code road map [Collin]
+**Morning:** *How to use PyCBC Inference 2*
+
+ * Sampler implementations and settings
+   * Emcee/EmceePT (~30m) [TBA]
+   * Epsie (~30m) [Collin Capano]
+   * CPNest (~30m) [TBA]
+   * PyMultiNest (~30m) [TBA]
+ * Available models and their use (~1h) [TBA]
+   * Test models
+   * Gaussian noise
+   * Marginalized phase
+   * Single template
+   * Relative binning (?)
+   * ROQ (?) [TBA]
+
+**Afternoon:** *How the code works*
+
+ * Code road map [Collin Capano]
    * What's called where
    * Module structure
- * An introduction to python classes [Collin? Alex Nitz?]
+ * A primer on python classes [TBA]
    * What is a class
    * Class inheritance
    * Abstract base classes
    * How this is used in the inference module
- * The models module [Alex Nitz?]
+ * The models module [TBA]
    * Basic API
    * How to add a new model
- * The sampler and I/O module [Collin]
+ * The sampler and I/O module [Collin Capano]
    * Broad overview
-
-**Afternoon:**
- * The waveforms module [Ian? Alex? Collin?]
-   * LALSuite wrapping
-   * Adding new waveforms
  * Parallelization [Alex Nitz]
    * Multiprocessing
    * MPI
- * How to contribute using github [?]
+ * How to contribute using github [TBA]
  * Open project time
 
 ## Thursday 16 May
