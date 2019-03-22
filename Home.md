@@ -1,3 +1,4 @@
+# PyCBC Inference Workshop
 ## 14 - 16 May, 2019
 ### University of Portsmouth, UK
 
