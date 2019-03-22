@@ -44,38 +44,38 @@
 
 **Morning:** *How to use PyCBC Inference 2*
 
- * Sampler implementations and settings
-   * Emcee/EmceePT (~30m) [TBA]
-   * Epsie (~30m) [Collin Capano]
-   * CPNest (~30m) [TBA]
-   * PyMultiNest (~30m) [TBA]
+ * MCMC implementations and settings (~1h)
+   * Emcee/EmceePT [TBA]
+   * Epsie [Collin Capano]
+ * Nested sampling implementations and settings (~1h)
+   * CPNest [TBA]
+   * PyMultiNest [TBA]
  * Available models and their use (~1h) [TBA]
    * Test models
    * Gaussian noise
    * Marginalized phase
    * Single template
    * Relative binning (?)
-   * ROQ (?) [TBA]
+   * ROQ (?)
 
 **Afternoon:** *How the code works*
 
- * Code road map [Collin Capano]
+ * Code road map (~30m) [Collin Capano]
    * What's called where
    * Module structure
- * A primer on python classes [TBA]
+ * *Tutorial* A primer on python classes (~30m) [Collin Capano]
    * What is a class
    * Class inheritance
    * Abstract base classes
    * How this is used in the inference module
- * The models module [TBA]
+   * The sampler and IO classes
+ * *Tutorial* The models module (~30m) [Alex Nitz]
    * Basic API
    * How to add a new model
- * The sampler and I/O module [Collin Capano]
-   * Broad overview
- * Parallelization [Alex Nitz]
+ * Parallelization (~30m) [Alex Nitz]
    * Multiprocessing
    * MPI
- * How to contribute using github [TBA]
+ * *Tutorial* How to contribute using github (~30m) [TBA]
  * Open project time
 
 ## Thursday 16 May
