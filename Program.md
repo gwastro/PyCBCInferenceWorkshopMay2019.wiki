@@ -4,7 +4,7 @@
 *Day's goal:* Understand how to do a parameter estimation analysis and how to interpret results.
 
 **Morning:** *Foundational concepts of gravitational-wave parameter estimation*
- * Intro to parameter estimation in gravitational wave astronomy (~40 min) [Collin Capano]
+ * Intro to parameter estimation in gravitational wave astronomy (~40 min) [TBA]
    * Basics of Bayesian Inference
    * Application to gravitational-wave astronomy
  * Markov-chain Monte Carlo (MCMC) (~40min) [TBA]
