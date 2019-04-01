@@ -1,11 +1,3 @@
-[[Home|PyCBC Inference Workshop]]
+[[http://www.icg.port.ac.uk/2019/04/workshop-on-gravitational-wave-bayesian-parameter-estimation-with-pycbc-inference/|PyCBC Inference Workshop]]
 
 [[Program]]
-
-[[Participants]]
-
-[[Registration]]
-
-[[Travel & Accommodations]]
-
-[[Venue]]
