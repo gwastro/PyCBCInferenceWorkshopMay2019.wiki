@@ -79,14 +79,14 @@
  * Open project time
 
 ## Thursday 16 May
-*Day's goal:* Work on projects, establish improvements to work on for future.
+*Day's goal:* Establish improvements to work on for future.
 
-This day will mostly be unstructured parallel time, giving people a chance to use PyCBC Inference for their own projects, and to ask questions about anything they found unclear from the first two days.
 
 **Morning:**
  * Bilby [TBA]
- * Discussion: what can be improved?
- * Discussion: how to implement on a cluster? Continue to use Condor? Slurm? Other options?
+ * Web-based tools for workflow visualization [Chris Biwer]
 
 **Afternoon:**
- * Open project time
+The afternoon will mostly be unstructured project and discussion time, giving people a chance to ask questions about anything they found unclear from the first two days. Multiple parallel discussions may occur. Possible discusions points:
+ * What can be improved?
+ * How to implement on a cluster? Continue to use Condor? Slurm? Other options?
