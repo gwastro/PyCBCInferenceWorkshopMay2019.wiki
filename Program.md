@@ -7,15 +7,13 @@
  * Intro to parameter estimation in gravitational wave astronomy (~40 min) [TBA]
    * Basics of Bayesian Inference
    * Application to gravitational-wave astronomy
- * Markov-chain Monte Carlo (MCMC) (~40min) [TBA]
+ * Markov-chain Monte Carlo (MCMC) (~40min) [Vivien Raymond]
    * Basic theory
    * Ensemble sampling
    * Parallel tempering
+   * Thermodynamic integration
    * Implementations
    * Practical considerations: convergence tests, thinning
- * Thermodynamic integration (~20min) [TBA]
-   * Theory
-   * Practical considerations
  * Nested sampling (~40min) [TBA]
    * Basic theory
    * Implementations
@@ -86,6 +84,7 @@
 This day will mostly be unstructured parallel time, giving people a chance to use PyCBC Inference for their own projects, and to ask questions about anything they found unclear from the first two days.
 
 **Morning:**
+ * Bilby [TBA]
  * Discussion: what can be improved?
  * Discussion: how to implement on a cluster? Continue to use Condor? Slurm? Other options?
 
