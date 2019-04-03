@@ -14,7 +14,7 @@
    * Thermodynamic integration
    * Implementations
    * Practical considerations: convergence tests, thinning
- * Nested sampling (~40min) [TBA]
+ * Nested sampling (~40min) [John Veitch]
    * Basic theory
    * Implementations
    * Practical considerations: choosing number of live points, tolerance; ...
