@@ -83,8 +83,8 @@
 
 
 **Morning:**
- * Bilby [TBA]
  * Web-based tools for workflow visualization [Chris Biwer]
+ * Bilby [TBA]
 
 **Afternoon:**
 The afternoon will mostly be unstructured project and discussion time, giving people a chance to ask questions about anything they found unclear from the first two days. Multiple parallel discussions may occur. Possible discusions points:
