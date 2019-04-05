@@ -44,9 +44,9 @@
 
 **Morning:** *How to use PyCBC Inference 2*
 
- * MCMC implementations and settings (~1h)
-   * Emcee/EmceePT [TBA]
-   * Epsie [Collin Capano]
+ * MCMC implementations and settings (~1h) [Collin Capano]
+   * Emcee/EmceePT
+   * Epsie
  * Nested sampling implementations and settings (~1h)
    * CPNest [TBA]
    * PyMultiNest [TBA]
