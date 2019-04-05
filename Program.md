@@ -35,7 +35,7 @@
    * Variable vs sampling vs waveform parameters
    * The distributions module
    * Using transforms
- * Using the workflows (~30m) [TBA]
+ * Using the workflows (~30m) [Chris Biwer]
    * Standard workflow
    * Injection (percentile-percentile test) workflow
 
