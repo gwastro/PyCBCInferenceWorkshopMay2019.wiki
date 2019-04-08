@@ -7,6 +7,8 @@
  * Intro to parameter estimation in gravitational wave astronomy (~40 min) [TBA]
    * Basics of Bayesian Inference
    * Application to gravitational-wave astronomy
+ * Gravitational waves from compact binary coalescence (~30min) [TBA]
+   * Physics, parameters, and degeneracies
  * Markov-chain Monte Carlo (MCMC) (~40min) [Vivien Raymond]
    * Basic theory
    * Ensemble sampling
