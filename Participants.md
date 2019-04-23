@@ -18,10 +18,12 @@
  * Wendy Mendoza (UTRGV)
  * Christopher Messenger (University of Glasgow)
  * Simone Mozzon (University of Portsmouth)
+ * Constantina Nicolaou (UCL)
  * Alex Nitz (AEI Hannover)
  * Laura Nuttall (University of Portsmouth)
  * Vivien Raymond (Cardiff University)
  * Steven Reyes (Syracuse University)
  * Nitheesh Sasankan
  * Marlin Schäfer (AEI Hannover)
+ * Mohammad Arif Shaikh
  * John Veitch (Glasgow University)
