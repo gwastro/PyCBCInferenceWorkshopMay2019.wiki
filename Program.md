@@ -9,7 +9,7 @@
    * Basics of Bayesian Inference
    * Application to gravitational-wave astronomy
 
-**9:45 - 10:30:** Gravitational waves from compact binary coalescence [TBA]
+**9:45 - 10:30:** Gravitational waves from compact binary coalescence [Sebastian Khan]
    * Physics, parameters, and degeneracies
 
 **10:30 - 11:00:** Break
