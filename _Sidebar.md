@@ -4,6 +4,8 @@
 
 [[Participants]]
 
+[[Registration]]
+
 [[Venue]]
 
 [[Travel & Accommodation]]
