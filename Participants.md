@@ -21,6 +21,7 @@
  * Constantina Nicolaou (UCL)
  * Alex Nitz (AEI Hannover)
  * Laura Nuttall (University of Portsmouth)
+ * Veronica Villa Ortega (University of Santiago de Compostela)
  * Vivien Raymond (Cardiff University)
  * Steven Reyes (Syracuse University)
  * Nitheesh Sasankan
