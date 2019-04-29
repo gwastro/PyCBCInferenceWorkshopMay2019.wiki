@@ -5,7 +5,7 @@
 
 ### Morning: Foundational concepts of gravitational-wave parameter estimation
 
-**9:00 - 9:45:** Intro to parameter estimation in gravitational wave astronomy [Collin Capano]
+**9:00 - 9:45:** Intro to parameter estimation in gravitational wave astronomy [TBA]
    * Basics of Bayesian Inference
    * Application to gravitational-wave astronomy
 
