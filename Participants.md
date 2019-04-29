@@ -26,5 +26,5 @@
  * Steven Reyes (Syracuse University)
  * Nitheesh Sasankan
  * Marlin Schäfer (AEI Hannover)
- * Mohammad Arif Shaikh
+ * Mohammad Arif Shaikh (Harish-Chandra Research Institute)
  * John Veitch (Glasgow University)
