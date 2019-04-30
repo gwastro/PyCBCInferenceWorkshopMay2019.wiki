@@ -1,5 +1,6 @@
  * Josu C. Aurrekoetxea (KCL)
  * Christopher Biwer (LANL)
+ * Stephanie Brown (AEI Hannover)
  * Sofie Helene Bruun (NBI)
  * Collin Capano (AEI Hannover)
  * Masinga Ngalula Carole
@@ -22,9 +23,11 @@
  * Alex Nitz (AEI Hannover)
  * Laura Nuttall (University of Portsmouth)
  * Veronica Villa Ortega (University of Santiago de Compostela)
+ * Matt Pitkin (University of Glasgow)
  * Vivien Raymond (Cardiff University)
  * Steven Reyes (Syracuse University)
  * Nitheesh Sasankan
  * Marlin Schäfer (AEI Hannover)
  * Mohammad Arif Shaikh (Harish-Chandra Research Institute)
  * John Veitch (Glasgow University)
+ * Julian Westerweck (AEI Hannover)
