@@ -129,7 +129,7 @@
 
 ### Afternoon
 
-**13:30 - 14:30:** BayesSummary [Charlie Hoy]
+**13:30 - 14:30:** PESummary [Charlie Hoy]
 
 The rest of the afternoon will mostly be unstructured project and discussion time, giving people a chance to ask questions about anything they found unclear from the first two days. Multiple parallel discussions may occur. Possible discusions points:
  * What can be improved?
