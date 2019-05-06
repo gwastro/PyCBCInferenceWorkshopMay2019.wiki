@@ -31,7 +31,7 @@
 
 ### Afternoon: How to use PyCBC Inference 1
 
-**14:00 - 15:00:** Introduction to PyCBC [Alex Nitz]
+**14:00 - 15:00:** Introduction to PyCBC [Alex Nitz] [**Tutorial**]
    * Tutorial covering basics of waveform generation, matched filtering
    * Data conditioning
    * PSD estimation
@@ -99,11 +99,11 @@
 
 **15:30 - 16:00:** Break
 
-**16:00 - 16:45:** The models module [Alex Nitz]
+**16:00 - 15:00:** The models module [Alex Nitz] [**Tutorial**]
    * Basic API
    * How to add a new model
 
-**16:45 - 17:30:** Parallelization [Alex Nitz]
+**17:00 - 17:30:** Parallelization [Alex Nitz]
    * Multiprocessing
    * MPI
 
