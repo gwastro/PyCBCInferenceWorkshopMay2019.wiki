@@ -80,7 +80,7 @@
    * Relative binning (?)
    * ROQ (?)
 
-**11:45 - 12:30:** Small group time
+**11:45 - 12:30:** LIGO/Virgo Collaboration development: Bilby [Vivien Raymond]
 
 **12:30 - 14:00:** Lunch
 
@@ -123,15 +123,13 @@
 
 **10:45 - 11:00:** Break
 
-**11:00 - 12:00:** LIGO/Virgo Collaboration development: Bilby [Vivien Raymond]
+**11:00 - 12:00:** PESummary [Charlie Hoy]
 
 **12:00 - 13:30:** Lunch
 
 ### Afternoon
 
-**13:30 - 14:30:** PESummary [Charlie Hoy]
-
-The rest of the afternoon will mostly be unstructured project and discussion time, giving people a chance to ask questions about anything they found unclear from the first two days. Multiple parallel discussions may occur. Possible discusions points:
+The afternoon will mostly be unstructured project and discussion time, giving people a chance to ask questions about anything they found unclear from the first two days. Multiple parallel discussions may occur. Possible discusions points:
  * What can be improved?
  * How to implement on a cluster? Continue to use Condor? Slurm? Other options?
 
