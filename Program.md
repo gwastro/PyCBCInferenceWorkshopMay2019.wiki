@@ -5,7 +5,7 @@
 
 ### Morning: Foundational concepts of gravitational-wave parameter estimation
 
-**9:00 - 9:10** Welcome [Collin Capano & Ian Harry]
+**9:00 - 9:10:** Welcome [Collin Capano & Ian Harry]
 
 **9:10 - 9:50:** Intro to parameter estimation in gravitational wave astronomy [Matthew Pitkin]
    * Basics of Bayesian Inference
