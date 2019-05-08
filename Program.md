@@ -5,11 +5,13 @@
 
 ### Morning: Foundational concepts of gravitational-wave parameter estimation
 
-**9:00 - 9:45:** Intro to parameter estimation in gravitational wave astronomy [Matthew Pitkin]
+**9:00 - 9:10** Welcome [Collin Capano & Ian Harry]
+
+**9:10 - 9:50:** Intro to parameter estimation in gravitational wave astronomy [Matthew Pitkin]
    * Basics of Bayesian Inference
    * Application to gravitational-wave astronomy
 
-**9:45 - 10:30:** Gravitational waves from compact binary coalescence [Sebastian Khan]
+**9:50 - 10:30:** Gravitational waves from compact binary coalescence [Sebastian Khan]
    * Physics, parameters, and degeneracies
 
 **10:30 - 11:00:** Break
