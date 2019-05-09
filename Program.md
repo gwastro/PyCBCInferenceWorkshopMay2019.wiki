@@ -74,7 +74,7 @@
 
 **10:30 - 11:00:** Break
 
-**11:00 - 11:45:** A primer on python classes [Collin Capano] [**Tutorial**]
+**11:00 - 11:45:** [A primer on python classes](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/PythonClassPrimer.ipynb) [Collin Capano] (**Tutorial**)
    * What is a class
    * Class inheritance
    * Abstract base classes
