@@ -62,7 +62,7 @@
 ## Wednesday 15 May
 *Day's goal:* Understand how the code works and how to modify it for new projects.
 
-### Morning: How to use PyCBC Inference 2
+### Morning: How to use PyCBC Inference 2 / How the code works
 
 **9:00 - 9:45:** MCMC implementations and settings [Collin Capano]
    * Emcee/EmceePT
@@ -74,42 +74,33 @@
 
 **10:30 - 11:00:** Break
 
-**11:00 - 11:45:** Available models and their use [Alex Nitz]
-   * Test models
-   * Gaussian noise
-   * Marginalized phase
-   * Single template
-   * Relative binning (?)
-   * ROQ (?)
+**11:00 - 11:45:** A primer on python classes [Collin Capano] [**Tutorial**]
+   * What is a class
+   * Class inheritance
+   * Abstract base classes
 
-**11:45 - 12:30:** LIGO/Virgo Collaboration development: Bilby [Vivien Raymond]
+**11:45 - 12:30:** Code road map [Collin Capano] [**Tutorial**]
+   * What's called where
+   * Module structure
 
 **12:30 - 14:00:** Lunch
 
 ### Afternoon: How the code works
 
-**14:00 - 14:45:** Code road map [Collin Capano]
-   * What's called where
-   * Module structure
-
-**14:45 - 15:30:** A primer on python classes [Collin Capano]
-   * What is a class
-   * Class inheritance
-   * Abstract base classes
-   * How this is used in the inference module
-   * The sampler and IO classes
+**14:00 - 15:30:** Available models and their use [Alex Nitz] [**Tutorial**]
+   * Basic API
+   * Available models
+   * How to add a new model
 
 **15:30 - 16:00:** Break
 
-**16:00 - 15:00:** The models module [Alex Nitz] [**Tutorial**]
-   * Basic API
-   * How to add a new model
+**16:00 - 16:45:** LIGO/Virgo Collaboration development: Bilby [Vivien Raymond]
 
-**17:00 - 17:30:** Parallelization [Alex Nitz]
+**16:45 - 17:15:** Parallelization [Alex Nitz]
    * Multiprocessing
    * MPI
 
-**17:30 - 18:00:** How to contribute using github [Ian Harry]
+**17:15 - 17:30:** How to contribute using github [Ian Harry]
 
 
 ## Thursday 16 May
