@@ -96,9 +96,9 @@
 
 **16:00 - 16:45:** LIGO/Virgo Collaboration development: Bilby [Vivien Raymond]
 
-**16:45 - 17:15:** Parallelization [Alex Nitz]
-   * Multiprocessing
-   * MPI
+**16:45 - 17:15:** Working with Models part2 [Alex Nitz]
+   * Continue with Model tutorials
+   * Exploratory work
 
 **17:15 - 17:30:** How to contribute using github [Ian Harry]
 
