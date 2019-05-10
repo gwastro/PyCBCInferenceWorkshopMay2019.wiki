@@ -87,7 +87,7 @@
 
 ### Afternoon: How the code works
 
-**14:00 - 15:30:** Available models and their use [Alex Nitz] [**Tutorial**]
+**14:00 - 15:30:** Working with Models [Alex Nitz] [**Tutorial**]
    * Basic API
    * Available models
    * How to add a new model
