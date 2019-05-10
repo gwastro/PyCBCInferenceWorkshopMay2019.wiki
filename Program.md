@@ -33,7 +33,7 @@
 
 ### Afternoon: How to use PyCBC Inference 1
 
-**14:00 - 15:00:** Introduction to PyCBC [Alex Nitz] [**Tutorial**]
+**14:00 - 15:00:** [Introduction to PyCBC / GW Signal Processing](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/GWSignalProcessing.ipynb) [Alex Nitz] [**Tutorial**]
    * Tutorial covering basics of waveform generation, matched filtering
    * Data conditioning
    * PSD estimation
