@@ -96,8 +96,9 @@
 
 **16:00 - 16:45:** LIGO/Virgo Collaboration development: Bilby [Vivien Raymond]
 
-**16:45 - 17:15:** Working with Models part2 [Alex Nitz]
+**16:45 - 17:15:** Continue working with tutorials [Alex Nitz]
    * Continue with Model tutorials and challenges
+   * Revisit tutorials found challenging or interesting
    * Exploratory work
 
 **17:15 - 17:30:** How to contribute using github [Ian Harry]
