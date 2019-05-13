@@ -6,3 +6,10 @@ We have the first floor of the building (remember that ground floor is floor 0 i
 
 Here are some instructions for finding the room. This assumes that you are approaching from walking along Burnaby Road, and have just gone past the Dennis Sciama building on your right-hand side (check-out Google maps).
 
+![Directions](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/raw/master/_images/IMG_3146.JPG)
+
+![Directions](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/raw/master/_images/IMG_3147.JPG)
+
+![Directions](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/raw/master/_images/IMG_3148.JPG)
+
+![Directions](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/raw/master/_images/IMG_3149.JPG)
