@@ -87,7 +87,7 @@
 
 ### Afternoon: How the code works
 
-**14:00 - 15:30:** Working with Models [Alex Nitz] [**Tutorial**]
+**14:00 - 15:30:** [Working with Models](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/ModelsAndPEByHand.ipynb) [Alex Nitz] [**Tutorial**]
    * Basic API
    * Available models
    * How to add a new model
