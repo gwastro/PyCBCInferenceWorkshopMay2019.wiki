@@ -41,12 +41,9 @@
 
 **15:00 - 15:15:** Break
 
-**15:15 - 16:15:** Introduction to PyCBC Inference [Collin Capano]
-   * Code overview
-   * How to set up a simple test run
-   * How to set up a CBC analysis
-   * Output file format
-   * Plotting results
+**15:15 - 16:15:** Introduction to PyCBC Inference [Collin Capano] [**Tutorials**]
+   1. [Running on an analytic test](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbc_inference_intro/1-analytic_example/IntroToPyCBCInference1.ipynb)
+   2. [How to set up a GW analysis](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbc_inference_intro/2-bbh_example/IntroToPyCBCInference2.ipynb)
 
 **16:15 - 16:30:** Break
 
