@@ -43,12 +43,16 @@
 
 **15:15 - 16:15:** Introduction to PyCBC Inference [Collin Capano] [**Tutorials**]
    1. [Running on an analytic test](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbc_inference_intro/1-analytic_example/IntroToPyCBCInference1.ipynb)
+
    2. [How to set up a GW analysis](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbc_inference_intro/2-bbh_example/IntroToPyCBCInference2.ipynb)
 
 **16:15 - 16:30:** Break
 
 **16:30 - 17:15:** Introduction to PyCBC Inference (continued) [Collin Capano] [**Tutorials**]
-   * [Advanced configuration settings](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbc_inference_intro/4-advanced_config_settings/IntroToPyCBCInference4.ipynb)
+
+   3. [Reading and plotting results](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbc_inference_intro/3-results_io/IntroToPyCBCInference3.ipynb)
+
+   4. [Advanced configuration settings](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbc_inference_intro/4-advanced_config_settings/IntroToPyCBCInference4.ipynb)
 
 **17:15 - 18:00:** Using the workflows [Chris Biwer]
    * Standard workflow
