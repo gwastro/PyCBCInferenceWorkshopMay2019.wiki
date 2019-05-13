@@ -61,7 +61,7 @@
 
 **9:00 - 9:45:** MCMC implementations and settings [Collin Capano]
    * Emcee/EmceePT
-   * Epsie
+   * [Epsie](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/Epsie.ipynb) (**Tutorial**)
 
 **9:45 - 10:30:** Nested sampling implementations and settings [Sumit Kumar]
    * CPNest
