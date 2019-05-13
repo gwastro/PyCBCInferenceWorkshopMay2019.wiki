@@ -74,9 +74,9 @@
    * Class inheritance
    * Abstract base classes
 
-**11:45 - 12:30:** Code road map [Collin Capano] [**Tutorial**]
+**11:45 - 12:30:** [Code road map](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbcinf_roadmap/2d-normal-example.ipynb) [Collin Capano] (**Tutorial**)
    * What's called where
-   * Module structure
+   * Example walk through
 
 **12:30 - 14:00:** Lunch
 
