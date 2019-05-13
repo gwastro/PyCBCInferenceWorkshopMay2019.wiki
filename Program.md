@@ -82,7 +82,7 @@
 
 ### Afternoon: How the code works
 
-**14:00 - 15:30:** [Working with Models ans using PyCBC Inference low level functions](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/ModelsAndPEByHand.ipynb) [Alex Nitz] [**Tutorial**]
+**14:00 - 15:30:** [Working with Models and using PyCBC Inference low level functions](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/ModelsAndPEByHand.ipynb) [Alex Nitz] [**Tutorial**]
    * Basic API
    * Available models
    * How to add a new model
