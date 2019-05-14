@@ -41,57 +41,56 @@
    * PSD estimation
    * Practical considerations: wrap around, inverse spectrum truncation, etc.
 
-**16:30 - 18:00:** Introduction to PyCBC Inference [Collin Capano] [**Tutorials**]
-   1. [Running on an analytic test](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbc_inference_intro/1-analytic_example/IntroToPyCBCInference1.ipynb)
-
-   2. [How to set up a GW analysis](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbc_inference_intro/2-bbh_example/IntroToPyCBCInference2.ipynb)
-
-   3. [Reading and plotting results](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbc_inference_intro/3-results_io/IntroToPyCBCInference3.ipynb)
-
-   4. [Advanced configuration settings](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbc_inference_intro/4-advanced_config_settings/IntroToPyCBCInference4.ipynb)
+**16:30 - 17:30:** How to setup and run PyCBC Inference [Collin Capano] [**Tutorials**]
+   * [Running on an analytic test](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbc_inference_intro/1-analytic_example/IntroToPyCBCInference1.ipynb)
+   * [How to set up a GW analysis](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbc_inference_intro/2-bbh_example/IntroToPyCBCInference2.ipynb)
 
 
 ## Wednesday 15 May
 *Day's goal:* Understand how the code works and how to modify it for new projects.
 
-### Morning: How to use PyCBC Inference 2 / How the code works
+### Morning: How to use PyCBC Inference 2
 
-**9:00 - 9:45:** MCMC implementations and settings [Collin Capano]
+**9:00 - 9:30:** MCMC implementations and settings [Collin Capano]
    * Emcee/EmceePT
 
-**9:45 - 10:30:** Nested sampling implementations and settings [Sumit Kumar]
+**9:30 - 10:15:** Nested sampling implementations and settings [Sumit Kumar]
    * CPNest
    * PyMultiNest
 
-**10:30 - 11:00:** Break
+**10:15 - 10:45:** Break
 
-**11:00 - 11:45:** Using the workflows [Chris Biwer]
+**10:45 - 11:30:** How to setup and run PyCBC Inference 2 [Collin Capano] (**Tutorials**)
+   * [Reading and plotting results](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbc_inference_intro/3-results_io/IntroToPyCBCInference3.ipynb)
+   * [Advanced configuration settings](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbc_inference_intro/4-advanced_config_settings/IntroToPyCBCInference4.ipynb)
+
+**11:30 - 12:00:** LIGO/Virgo Collaboration development: Bilby [Vivien Raymond]
+
+**12:00 - 13:30:** Lunch
+
+**13:30 - 14:15:** Using the workflows [Chris Biwer]
    * Standard workflow
    * Injection (percentile-percentile test) workflow
 
-**11:45 - 12:30:** [Code road map](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbcinf_roadmap/2d-normal-example.ipynb) [Collin Capano] (**Tutorial**)
+### Afternoon: How the code works
+
+**14:15 - 14:45:** [Code road map](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbcinf_roadmap/2d-normal-example.ipynb) [Collin Capano] (**Tutorial**)
    * What's called where
    * Example walk through
 
-**12:30 - 14:00:** Lunch
+**14:45 - 15:15:** Break
 
-### Afternoon: How the code works
-
-**14:00 - 15:30:** [Working with Models and using PyCBC Inference low level functions](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/ModelsAndPEByHand.ipynb) [Alex Nitz] [**Tutorial**]
+**15:15 - 16:00:** [Working with Models and using PyCBC Inference low level functions](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/ModelsAndPEByHand.ipynb) [Alex Nitz] [**Tutorial**]
    * Basic API
    * Available models
    * How to add a new model
 
-**15:30 - 16:00:** Break
-
-**16:00 - 16:45:** LIGO/Virgo Collaboration development: Bilby [Vivien Raymond]
-
-**16:45 - 17:15:** Continue working with tutorials [Alex Nitz]
+**16:00 - 16:45:** Continue working with tutorials [Alex Nitz]
    * Continue with Model tutorials and challenges
    * Revisit tutorials found challenging or interesting
    * Exploratory work
 
-**17:15 - 17:30:** How to contribute using github [Ian Harry]
+**16:45 - 17:00:** How to contribute using github [Ian Harry]
 
 
 ## Thursday 16 May
