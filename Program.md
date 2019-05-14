@@ -7,16 +7,16 @@
 
 **9:00 - 9:10:** Welcome [Collin Capano & Ian Harry]
 
-**9:10 - 9:50:** [Bayesian parameter estimation in gravitational wave astronomy](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/lecture-bayesinf.pdf) [Matthew Pitkin]
+**9:10 - 10:20:** [Bayesian parameter estimation in gravitational wave astronomy](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/lecture-bayesinf.pdf) [Matthew Pitkin]
    * Basics of Bayesian Inference
    * Application to gravitational-wave astronomy
 
-**9:50 - 10:30:** Gravitational waves from compact binary coalescence [Sebastian Khan]
+**10:20 - 10:40:** Break
+
+**10:40 - 11:25:** Gravitational waves from compact binary coalescence [Sebastian Khan]
    * Physics, parameters, and degeneracies
 
-**10:30 - 11:00:** Break
-
-**11:00 - 11:45:** Markov-chain Monte Carlo (MCMC) [Vivien Raymond]
+**11:30 - 12:20:** Markov-chain Monte Carlo (MCMC) [Vivien Raymond]
    * Basic theory
    * Ensemble sampling
    * Parallel tempering
@@ -24,39 +24,32 @@
    * Implementations
    * Practical considerations: convergence tests, thinning
 
-**11:45 - 12:30:** Nested sampling [John Veitch]
+**12:30 - 14:00:** Lunch
+
+**14:00 - 15:00:** Nested sampling [John Veitch]
    * Basic theory
    * Implementations
    * Practical considerations: choosing number of live points, tolerance; ...
 
-**12:30 - 14:00:** Lunch
-
 ### Afternoon: How to use PyCBC Inference 1
 
-**14:00 - 15:00:** [Introduction to PyCBC / GW Signal Processing](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/GWSignalProcessing.ipynb) [Alex Nitz] [**Tutorial**]
+**15:00 - 15:15:** Break
+
+**15:15 - 16:30:** [Introduction to PyCBC / GW Signal Processing](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/GWSignalProcessing.ipynb) [Alex Nitz] [**Tutorial**]
    * Tutorial covering basics of waveform generation, matched filtering
    * Data conditioning
    * PSD estimation
    * Practical considerations: wrap around, inverse spectrum truncation, etc.
 
-**15:00 - 15:15:** Break
-
-**15:15 - 16:15:** Introduction to PyCBC Inference [Collin Capano] [**Tutorials**]
+**16:30 - 18:00:** Introduction to PyCBC Inference [Collin Capano] [**Tutorials**]
    1. [Running on an analytic test](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbc_inference_intro/1-analytic_example/IntroToPyCBCInference1.ipynb)
 
    2. [How to set up a GW analysis](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbc_inference_intro/2-bbh_example/IntroToPyCBCInference2.ipynb)
-
-**16:15 - 16:30:** Break
-
-**16:30 - 17:15:** Introduction to PyCBC Inference (continued) [Collin Capano] [**Tutorials**]
 
    3. [Reading and plotting results](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbc_inference_intro/3-results_io/IntroToPyCBCInference3.ipynb)
 
    4. [Advanced configuration settings](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbc_inference_intro/4-advanced_config_settings/IntroToPyCBCInference4.ipynb)
 
-**17:15 - 18:00:** Using the workflows [Chris Biwer]
-   * Standard workflow
-   * Injection (percentile-percentile test) workflow
 
 ## Wednesday 15 May
 *Day's goal:* Understand how the code works and how to modify it for new projects.
@@ -65,7 +58,6 @@
 
 **9:00 - 9:45:** MCMC implementations and settings [Collin Capano]
    * Emcee/EmceePT
-   * [Epsie](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/Epsie.ipynb) (**Tutorial**)
 
 **9:45 - 10:30:** Nested sampling implementations and settings [Sumit Kumar]
    * CPNest
@@ -73,10 +65,9 @@
 
 **10:30 - 11:00:** Break
 
-**11:00 - 11:45:** [A primer on python classes](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/PythonClassPrimer.ipynb) [Collin Capano] (**Tutorial**)
-   * What is a class
-   * Class inheritance
-   * Abstract base classes
+**11:00 - 11:45:** Using the workflows [Chris Biwer]
+   * Standard workflow
+   * Injection (percentile-percentile test) workflow
 
 **11:45 - 12:30:** [Code road map](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbcinf_roadmap/2d-normal-example.ipynb) [Collin Capano] (**Tutorial**)
    * What's called where
@@ -125,6 +116,12 @@
 The afternoon will mostly be unstructured project and discussion time, giving people a chance to ask questions about anything they found unclear from the first two days. Multiple parallel discussions may occur. Possible discusions points:
  * What can be improved?
  * How to implement on a cluster? Continue to use Condor? Slurm? Other options?
+
+## Bonus tutorials
+
+The following are tutorials that we will not have time to do together in the workshop, but can be perused on your own:
+  * [A primer on python classes](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/PythonClassPrimer.ipynb)
+  * [Epsie](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/Epsie.ipynb)
 
 ***
 
