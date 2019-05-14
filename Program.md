@@ -80,15 +80,11 @@
 
 **14:45 - 15:15:** Break
 
-**15:15 - 16:00:** [Working with Models and using PyCBC Inference low level functions](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/ModelsAndPEByHand.ipynb) [Alex Nitz] [**Tutorial**]
+**15:15 - 16:45:** [Working with Models and using PyCBC Inference low level functions](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/ModelsAndPEByHand.ipynb) [Alex Nitz] [**Tutorial**]
    * Basic API
    * Available models
    * How to add a new model
-
-**16:00 - 16:45:** Continue working with tutorials [Alex Nitz]
-   * Continue with Model tutorials and challenges
-   * Revisit tutorials found challenging or interesting
-   * Exploratory work
+   * Using PE low level functions
 
 **16:45 - 17:00:** How to contribute using github [Ian Harry]
 
