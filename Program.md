@@ -7,7 +7,7 @@
 
 **9:00 - 9:10:** Welcome [Collin Capano & Ian Harry]
 
-**9:10 - 9:50:** Intro to parameter estimation in gravitational wave astronomy [Matthew Pitkin]
+**9:10 - 9:50:** [Bayesian parameter estimation in gravitational wave astronomy](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/lecture-bayesinf.pdf) [Matthew Pitkin]
    * Basics of Bayesian Inference
    * Application to gravitational-wave astronomy
 
