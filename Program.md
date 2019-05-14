@@ -116,9 +116,7 @@
 
 **10:45 - 11:00:** Break
 
-**11:00 - 12:00:** PESummary [Charlie Hoy]
-
-[PESummary Introduction](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pesummary/pesummary_workshop.ipynb) [Charlie Hoy] [**Tutorial**]
+**11:00 - 12:00:** [PESummary Introduction](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pesummary/pesummary_workshop.ipynb) [Charlie Hoy] [**Tutorial**]
 
 **12:00 - 13:30:** Lunch
 
