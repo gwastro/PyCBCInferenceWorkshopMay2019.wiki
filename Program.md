@@ -118,6 +118,8 @@
 
 **11:00 - 12:00:** PESummary [Charlie Hoy]
 
+(https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pesummary/pesummary_workshop.ipynb) [Charlie Hoy] [**Tutorial**]
+
 **12:00 - 13:30:** Lunch
 
 ### Afternoon
