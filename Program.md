@@ -98,13 +98,13 @@
 
 **9:45 - 10:00:** Break
 
-**10:00 - 10:45:** Web-based tools for workflow visualization [Chris Biwer]
+**10:00 - 11:00:** [PESummary Introduction](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pesummary/pesummary_workshop.ipynb) [Charlie Hoy] [**Tutorial**]
 
-**10:45 - 11:00:** Break
+**11:00 - 11:30:** Break
 
-**11:00 - 12:00:** [PESummary Introduction](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pesummary/pesummary_workshop.ipynb) [Charlie Hoy] [**Tutorial**]
+**11:30 - 12:15:** Web-based tools for workflow visualization [Chris Biwer]
 
-**12:00 - 13:30:** Lunch
+**12:30 - 14:00:** Lunch
 
 ### Afternoon
 
