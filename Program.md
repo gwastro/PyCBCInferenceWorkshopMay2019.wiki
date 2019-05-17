@@ -13,7 +13,7 @@
 
 **10:20 - 10:40:** Break
 
-**10:40 - 11:25:** Gravitational waves from compact binary coalescence [Sebastian Khan]
+**10:40 - 11:25:** [Gravitational waves from compact binary coalescence](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/lecture-khan_waveforms.pdf) [Sebastian Khan]
    * Physics, parameters, and degeneracies
 
 **11:30 - 12:20:** Markov-chain Monte Carlo (MCMC) [Vivien Raymond]
@@ -26,7 +26,7 @@
 
 **12:30 - 14:00:** Lunch
 
-**14:00 - 15:00:** Nested sampling [John Veitch]
+**14:00 - 15:00:** [Nested sampling](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/Veitch_Portsmouth_NestedSampling.pdf) [John Veitch]
    * Basic theory
    * Implementations
    * Practical considerations: choosing number of live points, tolerance; ...
@@ -52,7 +52,7 @@
 ### Morning: How to use PyCBC Inference 2
 
 **9:00 - 9:30:** MCMC implementations and settings [Collin Capano]
-   * Emcee/EmceePT
+   * [Emcee/EmceePT](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/tree/master/talk-EmceePT)
 
 **9:30 - 10:15:** Nested sampling implementations and settings [Sumit Kumar]
    * CPNest
@@ -68,7 +68,7 @@
 
 **12:00 - 13:30:** Lunch
 
-**13:30 - 14:15:** Using the workflows [Chris Biwer]
+**13:30 - 14:15:** [Using the workflows](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/pycbc_inference_workflow/workflow.ipynb) [Chris Biwer]
    * Standard workflow
    * Injection (percentile-percentile test) workflow
 
@@ -86,15 +86,14 @@
    * How to add a new model
    * Using PE low level functions
 
-**16:45 - 17:00:** How to contribute using github [Ian Harry]
-
+**16:45 - 17:00:** [How to contribute using github](https://github.com/gwastro/pycbc/blob/master/CONTRIBUTING.md)
 
 ## Thursday 16 May
 *Day's goal:* Establish improvements to work on for future.
 
 ### Morning: Future development
 
-**9:00 - 9:45:** Evidence calculation with parallel tempering: pitfalls, tips, and improvements [Steven Reyes]
+**9:00 - 9:45:** [Evidence calculation with parallel tempering: pitfalls, tips, and improvements](https://github.com/gwastro/PyCBCInferenceWorkshopMay2019/blob/master/BayesianModelSelectionWithParallelTempering.pdf) [Steven Reyes]
 
 **9:45 - 10:00:** Break
 
